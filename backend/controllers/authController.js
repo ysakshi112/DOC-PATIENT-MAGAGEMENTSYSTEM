@@ -5,10 +5,10 @@ const bcrypt = require("bcrypt");
 const User = require("../models/user.js");
 const Doctor = require("../models/doctor.js");
 const Nurse = require("../models/nurse.js");
-const { OAuth2Client } = require("google-auth-library");
+// const { OAuth2Client } = require("google-auth-library");
 require("dotenv").config();
 
-const client = new OAuth2Client(process.env.GOOGLE_CLIENT_ID);
+// const client = new OAuth2Client(process.env.GOOGLE_CLIENT_ID);
 
 const verifyUser = (req, res, next) => {
   const token = req.cookies.token;
