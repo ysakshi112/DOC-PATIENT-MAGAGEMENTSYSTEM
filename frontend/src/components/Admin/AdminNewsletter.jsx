@@ -12,7 +12,7 @@ function AdminNewsletter() {
   const fetchSentMessages = async () => {
     try {
       await axios.get(
-        "https://hmsmern.onrender.com/admin/get-sent-newsletter"
+        "https://doc-patient-magagementsystem.onrender.com/admin/get-sent-newsletter"
       )
       .then((res) =>{
         setSubscribers(res.data);

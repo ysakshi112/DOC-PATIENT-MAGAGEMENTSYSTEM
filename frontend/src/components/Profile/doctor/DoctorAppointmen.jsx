@@ -15,7 +15,7 @@ function DoctorAppointmen() {
     const fetchData = async () => {
       try {
         const response = await axios.get(
-          `https://hmsmern.onrender.com/appointment/get-appointment/${currentUser._id}`
+          `https://doc-patient-magagementsystem.onrender.com/appointment/get-appointment/${currentUser._id}`
         );
         setAppointments(response.data);
       } catch (error) {

@@ -12,7 +12,7 @@ function AdminPatient() {
     const fetchData = async () => {
       try {
         const response = await axios.get(
-          "https://hmsmern.onrender.com/admin/get-users"
+          "https://doc-patient-magagementsystem.onrender.com/admin/get-users"
         );
         setUsers(response.data);
       } catch (error) {
